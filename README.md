@@ -22,4 +22,4 @@ The build is not code-signed yet, so Windows SmartScreen may say "Windows protec
 
 This is a pre-release build that is still being tested and tuned. Expect rough edges.
 
-Current version: **0.66.1.0** (Windows, 64-bit).
+Current version: **0.66.2.0** (Windows, 64-bit).
